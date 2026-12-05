@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Local datasets
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.xls
+
+# Credentials
+.env
+.env.*
+
+# macOS
+.DS_Store
