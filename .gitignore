@@ -1,8 +1,10 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
 .venv/
 venv/
+env/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
@@ -13,10 +15,27 @@ data/*
 *.csv
 *.xlsx
 *.xls
+*.parquet
+*.pkl
+*.pickle
+*.sas7bdat
+*.xpt
 
-# Credentials
+# Generated analytical outputs
+data/local_outputs/
+capstone_complete_outputs/
+outputs/
+local_outputs/
+
+# Credentials and secrets
 .env
 .env.*
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
 
 # macOS
 .DS_Store
